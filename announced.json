@@ -1,6 +1,19 @@
 {
  "keys": [
-  "s1|svt|exams|content/secondary/s1/svt/exams/1tm2017-sciences.pdf",
+  "m1|arabic|lessons|https://www.youtube.com/watch?v=Lu8_UNCZpGw",
+  "m1|french|exams|content/middle/m1/french/exams/dzexams-1as2026-francais.pdf",
+  "m1|math|lessons|https://www.youtube.com/watch?v=8KHthlttiFE&list=PLLzfAMhLJ6f40TPe3u-XzAuZ7Fp3rQmHc",
+  "p1|math|exams|content/primary/p1/math/exams/dzexams-1ap2025-mathematiques.pdf",
+  "p1|math|exams|content/primary/p1/math/exams/dzexams-1ap2026-mathematiques.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2009_devoirs_dzmadrassa-2as-anglais-sujet-280555.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2015_devoirs_dzmadrassa-2as-anglais-sujet-276852.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2018_devoirs_dzmadrassa-2as-anglais-sujet-110477.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2018_devoirs_dzmadrassa-2as-anglais-sujet-115117.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2018_devoirs_dzmadrassa-2as-anglais-sujet-206972.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2019_devoirs_dzmadrassa-2as-anglais-sujet-156880.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2020_devoirs_dzmadrassa-2as-anglais-sujet-107730.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2022_devoirs_dzmadrassa-2as-anglais-sujet-183750.pdf",
+  "s2|english|exams|content/secondary/s2/english/exams/2as_anglais2024_devoirs_dzmadrassa-2as-anglais-sujet-148704.pdf",
   "s2|english|exams|content/secondary/s2/english/exams/2as_anglais_examens_dzmadrassa-2as-anglais-sujet-197203-2013.pdf",
   "s2|english|exams|content/secondary/s2/english/exams/2as_anglais_examens_dzmadrassa-2as-anglais-sujet-593986.pdf",
   "s2|math|summaries|https://www.youtube.com/watch?v=SrcJ5O1LXjo&list=PLwOUJgF01eaR73GR-oYguRVnsHAGZJw45&index=4",
@@ -68,7 +81,11 @@
   "s3|philosophy|exams|content/secondary/s3/philosophy/exams/exam-philo-3as-2tr_Compressed2021.pdf",
   "s3|philosophy|exams|content/secondary/s3/philosophy/exams/exam-philo-3as-3tr2023.pdf",
   "s3|philosophy|exams|content/secondary/s3/philosophy/exams/exam-philo-3ges-2tr-compressed2022.pdf",
+  "s3|philosophy|exams|content/secondary/s3/philosophy/exams/exam-philo2024-3as-2tr.pdf",
+  "s3|philosophy|exams|content/secondary/s3/philosophy/exams/exam-philo2024-3as-3tr.pdf",
+  "s3|physics|exams|content/secondary/s3/physics/exams/bac-2016-phys-m-tm.pdf",
   "s3|physics|exams|content/secondary/s3/physics/exams/bac-math-physics-2025.pdf",
+  "s3|physics|exams|content/secondary/s3/physics/exams/physique-3as2025.pdf",
   "s3|svt|exams|content/secondary/s3/svt/exams/exam-scienc-3as-1tr-compressed2021.pdf",
   "s3|svt|exams|content/secondary/s3/svt/exams/exam-scienc-3as-3tr-compressed2019.pdf"
  ]

@@ -603,6 +603,85 @@
         "section": "exams",
         "exam_year": 2017
       }
+    },
+    {
+      "id": "n002",
+      "date": "2026-11-29",
+      "title": "تمت إضافة فيديو: فيديو شامل لدروس اللغة العربية للفصل الأول",
+      "body": "الأولى متوسط - عربية",
+      "year": "m1",
+      "target": {
+        "subject": "arabic",
+        "section": "lessons"
+      }
+    },
+    {
+      "id": "n003",
+      "date": "2026-11-29",
+      "title": "تمت إضافة dzexams 1 as 2026 فرنسية",
+      "body": "الأولى متوسط - فرنسية",
+      "year": "m1",
+      "target": {
+        "subject": "french",
+        "section": "exams",
+        "exam_year": 2026
+      }
+    },
+    {
+      "id": "n004",
+      "date": "2026-11-29",
+      "title": "تمت إضافة فيديو: فيديو شامل الرياضيات للفصل الأول",
+      "body": "الأولى متوسط - رياضيات",
+      "year": "m1",
+      "target": {
+        "subject": "math",
+        "section": "lessons"
+      }
+    },
+    {
+      "id": "n005",
+      "date": "2026-11-29",
+      "title": "تمت إضافة 2 ملفات في امتحانات وحلول رياضيات",
+      "body": "الأولى ابتدائي - رياضيات: dzexams 1 ap 2026 رياضيات • dzexams 1 ap 2025 رياضيات",
+      "year": "p1",
+      "target": {
+        "subject": "math",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n006",
+      "date": "2026-11-29",
+      "title": "تمت إضافة 9 ملفات في امتحانات وحلول إنجليزية",
+      "body": "الثانية ثانوي - إنجليزية: 2 as إنجليزية 2024 devoirs dzmadrassa 2 as إنجليزية الموضوع 148704 • 2 as إنجليزية 2022 devoirs dzmadrassa 2 as إنجليزية الموضوع 183750 • 2 as إنجليزية 2020 devoirs dzmadrassa 2 as إنجليزية الموضوع 107730 …",
+      "year": "s2",
+      "target": {
+        "subject": "english",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n007",
+      "date": "2026-11-29",
+      "title": "تمت إضافة 2 ملفات في امتحانات وحلول فلسفة",
+      "body": "الثالثة ثانوي - فلسفة: اختبار philo 2024 3 as 3 tr • اختبار philo 2024 3 as 2 tr",
+      "year": "s3",
+      "target": {
+        "subject": "philosophy",
+        "section": "exams",
+        "exam_year": 2024
+      }
+    },
+    {
+      "id": "n008",
+      "date": "2026-11-29",
+      "title": "تمت إضافة 2 ملفات في امتحانات وحلول علوم فيزيائية",
+      "body": "الثالثة ثانوي - علوم فيزيائية: فيزياء 3 as 2025 • بكالوريا 2016 phys m tm",
+      "year": "s3",
+      "target": {
+        "subject": "physics",
+        "section": "exams"
+      }
     }
   ]
 }
