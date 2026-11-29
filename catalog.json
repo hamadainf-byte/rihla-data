@@ -425,6 +425,11 @@
           "summaries": [],
           "exams": [
             {
+              "title": "فيزياء 3 as 2025",
+              "url": "content/secondary/s3/physics/exams/physique-3as2025.pdf",
+              "year": 2025
+            },
+            {
               "title": "بكالوريا رياضيات physics 2025",
               "url": "content/secondary/s3/physics/exams/bac-math-physics-2025.pdf",
               "year": 2025
