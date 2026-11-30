@@ -128,6 +128,17 @@
       "name": "إنجليزية",
       "enabled": true,
       "years": {
+        "m3": {
+          "lessons": [],
+          "summaries": [],
+          "exams": [
+            {
+              "title": "موضوع اختبار الفصل الثاني 2018 اللغة الانجليزية الثالثة متوسط",
+              "url": "content/middle/m3/english/exams/%D9%85%D9%88%D8%B6%D9%88%D8%B9%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%202018-%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9%20%D9%85%D8%AA%D9%88%D8%B3%D8%B7.pdf",
+              "year": 2018
+            }
+          ]
+        },
         "s2": {
           "lessons": [],
           "summaries": [],
@@ -681,6 +692,18 @@
       "target": {
         "subject": "physics",
         "section": "exams"
+      }
+    },
+    {
+      "id": "n009",
+      "date": "2026-11-30",
+      "title": "تمت إضافة موضوع اختبار الفصل الثاني 2018 اللغة الانجليزية الثالثة متوسط",
+      "body": "الثالثة متوسط - إنجليزية",
+      "year": "m3",
+      "target": {
+        "subject": "english",
+        "section": "exams",
+        "exam_year": 2018
       }
     }
   ]

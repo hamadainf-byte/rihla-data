@@ -89,5 +89,17 @@
       "subject": "physics",
       "section": "exams"
     }
+  },
+  {
+    "id": "n009",
+    "date": "2026-11-30",
+    "title": "تمت إضافة موضوع اختبار الفصل الثاني 2018 اللغة الانجليزية الثالثة متوسط",
+    "body": "الثالثة متوسط - إنجليزية",
+    "year": "m3",
+    "target": {
+      "subject": "english",
+      "section": "exams",
+      "exam_year": 2018
+    }
   }
 ]
