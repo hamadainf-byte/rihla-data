@@ -128,6 +128,17 @@
       "name": "إنجليزية",
       "enabled": true,
       "years": {
+        "m2": {
+          "lessons": [],
+          "summaries": [],
+          "exams": [
+            {
+              "title": "dzexams 2 am إنجليزية 2021",
+              "url": "content/middle/m2/english/exams/dzexams-2am-anglais2021.pdf",
+              "year": 2021
+            }
+          ]
+        },
         "m3": {
           "lessons": [],
           "summaries": [],
@@ -704,6 +715,18 @@
         "subject": "english",
         "section": "exams",
         "exam_year": 2018
+      }
+    },
+    {
+      "id": "n010",
+      "date": "2026-12-01",
+      "title": "تمت إضافة dzexams 2 am إنجليزية 2021",
+      "body": "الثانية متوسط - إنجليزية",
+      "year": "m2",
+      "target": {
+        "subject": "english",
+        "section": "exams",
+        "exam_year": 2021
       }
     }
   ]
