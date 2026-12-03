@@ -284,5 +284,17 @@
       "section": "exams",
       "exam_year": 2025
     }
+  },
+  {
+    "id": "n026",
+    "date": "2026-12-03",
+    "title": "تمت إضافة امتحان+الحل النموذجي عربية2026",
+    "body": "الثالثة ثانوي - عربية",
+    "year": "s3",
+    "target": {
+      "subject": "arabic",
+      "section": "exams",
+      "exam_year": 2026
+    }
   }
 ]
