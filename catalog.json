@@ -374,12 +374,12 @@
               "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20%283%29.pdf"
             },
             {
-              "title": "انجليزية (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20%282%29.pdf"
-            },
-            {
               "title": "انجليزية",
               "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9.pdf"
+            },
+            {
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9.pdf"
             }
           ]
         }
@@ -934,6 +934,17 @@
         "subject": "arabic",
         "section": "exams",
         "exam_year": 2026
+      }
+    },
+    {
+      "id": "n027",
+      "date": "2026-12-03",
+      "title": "تمت إضافة امتحان الفصل الاول+الحل النموذجي انجليزية",
+      "body": "الثالثة ثانوي - إنجليزية",
+      "year": "s3",
+      "target": {
+        "subject": "english",
+        "section": "exams"
       }
     }
   ]
