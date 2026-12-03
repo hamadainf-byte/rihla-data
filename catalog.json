@@ -26,8 +26,8 @@
               "year": 2026
             },
             {
-              "title": "عربية2025",
-              "url": "content/secondary/s3/arabic/exams/%D8%B9%D8%B1%D8%A8%D9%8A%D8%A92025.pdf",
+              "title": "امتحان+الحل النموذجي عربية2025",
+              "url": "content/secondary/s3/arabic/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A92025.pdf",
               "year": 2025
             }
           ]
@@ -910,6 +910,18 @@
       "target": {
         "subject": "svt",
         "section": "exams"
+      }
+    },
+    {
+      "id": "n025",
+      "date": "2026-12-03",
+      "title": "تمت إضافة امتحان+الحل النموذجي عربية2025",
+      "body": "الثالثة ثانوي - عربية",
+      "year": "s3",
+      "target": {
+        "subject": "arabic",
+        "section": "exams",
+        "exam_year": 2025
       }
     }
   ]
