@@ -216,138 +216,99 @@
           "summaries": [],
           "exams": [
             {
-              "title": "انجليزية2026",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92026.pdf",
-              "year": 2026
-            },
-            {
-              "title": "انجليزية2025 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92025%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2025",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92025.pdf",
               "year": 2025
             },
             {
-              "title": "انجليزية2025",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92025.pdf",
-              "year": 2025
-            },
-            {
-              "title": "انجليزية2024 (4)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024%20%284%29.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2024 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024%20%282%29.pdf",
               "year": 2024
             },
             {
-              "title": "انجليزية2024 (3)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024%20%283%29.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2024",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024.pdf",
               "year": 2024
             },
             {
-              "title": "انجليزية2024 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024%20%282%29.pdf",
-              "year": 2024
-            },
-            {
-              "title": "انجليزية2024",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92024.pdf",
-              "year": 2024
-            },
-            {
-              "title": "انجليزية2023 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92023%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2023",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92023.pdf",
               "year": 2023
             },
             {
-              "title": "انجليزية2023",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92023.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2023 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92023%20%282%29.pdf",
               "year": 2023
             },
             {
-              "title": "انجليزية2022 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92022%20%282%29.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2023",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92023.pdf",
+              "year": 2023
+            },
+            {
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2022",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92022.pdf",
               "year": 2022
             },
             {
-              "title": "انجليزية2022",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92022.pdf",
-              "year": 2022
-            },
-            {
-              "title": "انجليزية2020 (7)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%287%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2020 (3)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%283%29.pdf",
               "year": 2020
             },
             {
-              "title": "انجليزية2020 (6)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%286%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2020 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%282%29.pdf",
               "year": 2020
             },
             {
-              "title": "انجليزية2020 (5)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%285%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2020",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020.pdf",
               "year": 2020
             },
             {
-              "title": "انجليزية2020 (4)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%284%29.pdf",
-              "year": 2020
-            },
-            {
-              "title": "انجليزية2020 (3)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%283%29.pdf",
-              "year": 2020
-            },
-            {
-              "title": "انجليزية2020 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020%20%282%29.pdf",
-              "year": 2020
-            },
-            {
-              "title": "انجليزية2020",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92020.pdf",
-              "year": 2020
-            },
-            {
-              "title": "انجليزية2019 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019%20%282%29.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2019 (4)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019%20%284%29.pdf",
               "year": 2019
             },
             {
-              "title": "انجليزية2019",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2019 (3)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019%20%283%29.pdf",
               "year": 2019
             },
             {
-              "title": "انجليزية2018 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92018%20%282%29.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2019 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019%20%282%29.pdf",
+              "year": 2019
+            },
+            {
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية2019",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92019.pdf",
+              "year": 2019
+            },
+            {
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي انجليزية2018",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92018.pdf",
               "year": 2018
             },
             {
-              "title": "انجليزية2018",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92018.pdf",
-              "year": 2018
-            },
-            {
-              "title": "انجليزية2017 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92017%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2017 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92017%20%282%29.pdf",
               "year": 2017
             },
             {
-              "title": "انجليزية2017",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92017.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2017",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92017.pdf",
               "year": 2017
             },
             {
-              "title": "انجليزية2015 (2)",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92015%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2015 (2)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92015%20%282%29.pdf",
               "year": 2015
             },
             {
-              "title": "انجليزية2015",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92015.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية2015",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A92015.pdf",
               "year": 2015
-            },
-            {
-              "title": "انجليزية",
-              "url": "content/secondary/s3/english/exams/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9.pdf"
             },
             {
               "title": "امتحان الفصل الثاني+الحل النموذجي انجليزية",
@@ -360,6 +321,10 @@
             {
               "title": "امتحان الفصل الاول+الحل النموذجي انجليزية(1)",
               "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%281%29.pdf"
+            },
+            {
+              "title": "امتحان الفصل الاول+الحل النموذجي انجليزية (4)",
+              "url": "content/secondary/s3/english/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20%284%29.pdf"
             },
             {
               "title": "امتحان الفصل الاول+الحل النموذجي انجليزية (3)",
@@ -944,6 +909,17 @@
       "date": "2026-12-03",
       "title": "تمت إضافة 5 ملفات في امتحانات وحلول إنجليزية",
       "body": "الثالثة ثانوي - إنجليزية: امتحان الفصل الثاني+الحل النموذجي انجليزية • امتحان الفصل الثالث+الحل النموذجي انجليزية • امتحان الفصل الاول+الحل النموذجي انجليزية(1) …",
+      "year": "s3",
+      "target": {
+        "subject": "english",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n029",
+      "date": "2026-12-04",
+      "title": "تمت إضافة 20 ملفات في امتحانات وحلول إنجليزية",
+      "body": "الثالثة ثانوي - إنجليزية: امتحان الفصل الثاني+الحل النموذجي انجليزية2025 • امتحان الفصل الاول+الحل النموذجي انجليزية2024 (2) • امتحان الفصل الاول+الحل النموذجي انجليزية2024 …",
       "year": "s3",
       "target": {
         "subject": "english",
