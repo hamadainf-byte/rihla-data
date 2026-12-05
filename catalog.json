@@ -81,8 +81,8 @@
           "summaries": [],
           "exams": [
             {
-              "title": "رياضيات2025",
-              "url": "content/secondary/s3/math/exams/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA2025.pdf",
+              "title": "امتحان الباكالوريا +الحل النموذجي رياضيات2025",
+              "url": "content/secondary/s3/math/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA2025.pdf",
               "year": 2025
             }
           ]
@@ -110,14 +110,14 @@
           "summaries": [],
           "exams": [
             {
-              "title": "فرنسية2026",
-              "url": "content/secondary/s3/french/exams/%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A92026.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي فرنسية2026",
+              "url": "content/secondary/s3/french/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A92026.pdf",
               "year": 2026
             },
             {
-              "title": "فرنسية2019",
-              "url": "content/secondary/s3/french/exams/%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A92019.pdf",
-              "year": 2019
+              "title": "امتحان الفصل الاول+الحل النموذجي فرنسية2018",
+              "url": "content/secondary/s3/french/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A92018.pdf",
+              "year": 2018
             }
           ]
         }
@@ -370,18 +370,18 @@
           "summaries": [],
           "exams": [
             {
-              "title": "تاريخ و جغرافيا2026",
-              "url": "content/secondary/s3/hist_geo/exams/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%20%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72026.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي تاريخ وجغرافيا2026",
+              "url": "content/secondary/s3/hist_geo/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72026.pdf",
               "year": 2026
             },
             {
-              "title": "تاريخ و جغرافيا2025",
-              "url": "content/secondary/s3/hist_geo/exams/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%20%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72025.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي تاريخ وجغرافيا2025",
+              "url": "content/secondary/s3/hist_geo/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72025.pdf",
               "year": 2025
             },
             {
-              "title": "تاريخ و جغرافيا2020",
-              "url": "content/secondary/s3/hist_geo/exams/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%20%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72020.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي تاريخ و جغرافيا2020",
+              "url": "content/secondary/s3/hist_geo/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%20%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A72020.pdf",
               "year": 2020
             }
           ]
@@ -544,43 +544,38 @@
           "summaries": [],
           "exams": [
             {
-              "title": "علوم اسلامية2026",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92026.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2026",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92026.pdf",
               "year": 2026
             },
             {
-              "title": "علوم اسلامية2025",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92025.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2025",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92025.pdf",
               "year": 2025
             },
             {
-              "title": "علوم اسلامية2021",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92021.pdf",
+              "title": "امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2021",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%20-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92021.pdf",
               "year": 2021
             },
             {
-              "title": "علوم اسلامية2020 (2)",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92020%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي علوم اسلامية2020",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92020.pdf",
               "year": 2020
             },
             {
-              "title": "علوم اسلامية2020",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92020.pdf",
-              "year": 2020
-            },
-            {
-              "title": "علوم اسلامية2019 (2)",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92019%20%282%29.pdf",
+              "title": "امتحان الفصل الثاني+الحل النموذجي علوم اسلامية2019",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92019.pdf",
               "year": 2019
             },
             {
-              "title": "علوم اسلامية2019",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92019.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي علوم اسلامية2019",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92019.pdf",
               "year": 2019
             },
             {
-              "title": "علوم اسلامية2018",
-              "url": "content/secondary/s3/islamic_sci/exams/%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92018.pdf",
+              "title": "امتحان الفصل الاول+الحل النموذجي علوم اسلامية2018",
+              "url": "content/secondary/s3/islamic_sci/exams/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%2B%D8%A7%D9%84%D8%AD%D9%84%20%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A-%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A92018.pdf",
               "year": 2018
             }
           ]
@@ -924,6 +919,51 @@
       "target": {
         "subject": "english",
         "section": "exams"
+      }
+    },
+    {
+      "id": "n030",
+      "date": "2026-12-05",
+      "title": "تمت إضافة 2 ملفات في امتحانات وحلول فرنسية",
+      "body": "الثالثة ثانوي - فرنسية: امتحان الباكالوريا التجريبي+الحل النموذجي فرنسية2026 • امتحان الفصل الاول+الحل النموذجي فرنسية2018",
+      "year": "s3",
+      "target": {
+        "subject": "french",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n031",
+      "date": "2026-12-05",
+      "title": "تمت إضافة 3 ملفات في امتحانات وحلول تاريخ وجغرافيا",
+      "body": "الثالثة ثانوي - تاريخ وجغرافيا: امتحان الباكالوريا التجريبي+الحل النموذجي تاريخ وجغرافيا2026 • امتحان الباكالوريا التجريبي+الحل النموذجي تاريخ وجغرافيا2025 • امتحان الفصل الثاني+الحل النموذجي تاريخ و جغرافيا2020",
+      "year": "s3",
+      "target": {
+        "subject": "hist_geo",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n032",
+      "date": "2026-12-05",
+      "title": "تمت إضافة 7 ملفات في امتحانات وحلول علوم إسلامية",
+      "body": "الثالثة ثانوي - علوم إسلامية: امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2026 • امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2025 • امتحان الباكالوريا التجريبي+الحل النموذجي علوم اسلامية2021 …",
+      "year": "s3",
+      "target": {
+        "subject": "islamic_sci",
+        "section": "exams"
+      }
+    },
+    {
+      "id": "n033",
+      "date": "2026-12-05",
+      "title": "تمت إضافة امتحان الباكالوريا +الحل النموذجي رياضيات2025",
+      "body": "الثالثة ثانوي - رياضيات",
+      "year": "s3",
+      "target": {
+        "subject": "math",
+        "section": "exams",
+        "exam_year": 2025
       }
     }
   ]
